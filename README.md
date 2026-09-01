@@ -1,8 +1,7 @@
-# Iranian Car Model Classification — Built From Scratch
+# Iranian Car Model Classification 
 
 ## What is this?
-My third end-to-end ML project (computer vision), built using only PyTorch
-documentation. No copied notebooks, no templates. Every decision below is mine.
+My third end-to-end ML project (computer vision)
 
 ## The problem
 Predict car model from a photo. 13 classes of common cars in Iran's market
